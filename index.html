@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Раджаби Расин Пирмахмад | Резюме</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #eef2f5;
+            color: #1a2c3e;
+            line-height: 1.45;
+            padding: 2rem 1.5rem;
+        }
+
+        .resume-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0b2b3b 0%, #1a4a5f 100%);
+            color: white;
+            padding: 2rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .title-section h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 0.4rem;
+        }
+        .title-section h1 span {
+            font-weight: 500;
+            color: #cbdde6;
+        }
+        .print-btn {
+            background: rgba(255,255,255,0.2);
+            border: 1px solid rgba(255,255,255,0.4);
+            padding: 0.6rem 1.3rem;
+            border-radius: 40px;
+            color: white;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .print-btn:hover {
+            background: rgba(255,255,255,0.35);
+            transform: scale(0.97);
+        }
+
+        .resume-grid {
+            display: grid;
+            grid-template-columns: 34% 66%;
+        }
+
+        .left-panel {
+            background: #f9fcfe;
+            border-right: 1px solid #e2edf2;
+            padding: 2rem 1.8rem;
+        }
+
+        .right-panel {
+            background: white;
+            padding: 2rem 2rem 2rem 2rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+        .section-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #1f6e8c;
+            margin-bottom: 1.2rem;
+            border-left: 4px solid #1f6e8c;
+            padding-left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section-title i {
+            font-size: 1rem;
+            color: #2c7da0;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 0.9rem;
+            font-size: 0.9rem;
+            color: #2c3e4e;
+            word-break: break-word;
+        }
+        .contact-item i {
+            width: 22px;
+            color: #1f6e8c;
+            font-size: 1rem;
+            text-align: center;
+        }
+        .contact-item a {
+            color: #1a4a5f;
+            text-decoration: none;
+            transition: 0.15s;
+            border-bottom: 1px dotted transparent;
+        }
+        .contact-item a:hover {
+            border-bottom-color: #1f6e8c;
+            color: #0b4b62;
+        }
+
+        .info-badge {
+            background: #eef2f5;
+            padding: 0.9rem;
+            border-radius: 18px;
+            margin-bottom: 1rem;
+        }
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.7rem;
+            font-size: 0.9rem;
+        }
+        .info-label {
+            font-weight: 600;
+            color: #2b6c86;
+        }
+        .info-value {
+            color: #1e2f3a;
+        }
+
+        .lang-item {
+            margin-bottom: 1rem;
+        }
+        .lang-name {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        .progress-bar {
+            background: #dfe9ef;
+            border-radius: 20px;
+            height: 8px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            background: #1f6e8c;
+            height: 8px;
+            border-radius: 20px;
+            width: 0%;
+        }
+        .skill-chip {
+            background: #e9f0f5;
+            padding: 5px 12px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin: 0.25rem 0.4rem 0.25rem 0;
+            font-weight: 500;
+            color: #1f5e76;
+        }
+
+        .job {
+            margin-bottom: 1.8rem;
+        }
+        .job-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.4rem;
+        }
+        .job-title {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #1e2f3a;
+        }
+        .job-company {
+            font-weight: 600;
+            color: #1f6e8c;
+        }
+        .job-date {
+            font-size: 0.8rem;
+            color: #6c8b9b;
+            background: #eff3f6;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+        }
+        .job-duties {
+            margin-top: 0.6rem;
+            padding-left: 1.2rem;
+            list-style-type: none;
+        }
+        .job-duties li {
+            font-size: 0.85rem;
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .job-duties li i {
+            color: #2c7da0;
+            font-size: 0.7rem;
+            margin-top: 0.2rem;
+            width: 14px;
+        }
+
+        .edu-item {
+            margin-bottom: 1rem;
+        }
+        .edu-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .edu-meta {
+            font-size: 0.8rem;
+            color: #4e6b7a;
+            margin-bottom: 0.2rem;
+        }
+
+        .course-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.3rem;
+        }
+        .course-badge {
+            background: #ecf3f8;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1e566e;
+        }
+        hr {
+            margin: 1rem 0;
+            border: none;
+            height: 1px;
+            background: #e0ecf2;
+        }
+
+        .hadith-box {
+            background: #fdf7e3;
+            border-right: 4px solid #d4af37;
+            padding: 1rem 1.2rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: #2c3e2b;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        .hadith-text {
+            font-style: italic;
+            font-weight: 500;
+        }
+        .arabic-respect {
+            font-family: 'Times New Roman', 'Amiri', serif;
+            font-size: 0.95rem;
+            background: #f5f0e0;
+            display: inline-block;
+            padding: 0.1rem 0.4rem;
+            border-radius: 12px;
+            margin-top: 4px;
+        }
+        .toast-msg {
+            position: fixed;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1a2c3e;
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.2s;
+            pointer-events: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 780px) {
+            body {
+                padding: 1rem;
+            }
+            .resume-grid {
+                grid-template-columns: 1fr;
+            }
+            .left-panel {
+                border-right: none;
+                border-bottom: 1px solid #e2edf2;
+            }
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .title-section h1 {
+                font-size: 1.7rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .print-btn {
+                display: none;
+            }
+            .resume-container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            .left-panel {
+                background: #fafefe;
+                border-right: 1px solid #ccc;
+            }
+            .progress-bar {
+                background: #ddd;
+            }
+            a {
+                text-decoration: none;
+                color: black;
+            }
+            .contact-item a {
+                color: black;
+            }
+        }
+
+        .small-note {
+            font-size: 0.75rem;
+            color: #6d8e9e;
+            margin-top: 0.8rem;
+            text-align: center;
+        }
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        i.fa, i.far, i.fas {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+    <div class="header">
+        <div class="title-section">
+            <h1>Раджаби Расин <span>Пирмахмад</span></h1>
+        </div>
+        <div class="print-btn" id="printResumeBtn">
+            <i class="fas fa-print"></i> Распечатать / PDF
+        </div>
+    </div>
+
+    <div class="resume-grid">
+        <!-- LEFT COLUMN -->
+        <div class="left-panel">
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-address-card"></i> Контакты
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span id="phoneValue">+992 777 111 640</span>
+                    <i class="fas fa-copy" style="cursor: pointer; margin-left: auto; color:#1f6e8c; font-size: 0.8rem;" onclick="copyToClipboard('+992 777 111 640', 'Телефон скопирован')"></i>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span id="emailValue">rasin.rajaby27@gmail.com</span>
+                    <i class="fas fa-copy" style="cursor: pointer; margin-left: auto; color:#1f6e8c; font-size: 0.8rem;" onclick="copyToClipboard('rasin.rajaby27@gmail.com', 'Email скопирован')"></i>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span id="telegramValue">@rrp1990</span>
+                    <i class="fas fa-copy" style="cursor: pointer; margin-left: auto; color:#1f6e8c; font-size: 0.8rem;" onclick="copyToClipboard('@rrp1990', 'Telegram скопирован')"></i>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Душанбе, Таджикистан</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-id-card"></i>
+                    <span>Гражданство: Таджикистан</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-user-circle"></i> Личные данные
+                </div>
+                <div class="info-badge">
+                    <div class="info-row"><span class="info-label">Возраст:</span><span class="info-value">36 лет</span></div>
+                    <div class="info-row"><span class="info-label">Семейное положение:</span><span class="info-value">Женат, есть ребёнок</span></div>
+                    <div class="info-row"><span class="info-label">Водительские права:</span><span class="info-value">Категория B</span></div>
+                    <div class="info-row"><span class="info-label">Вероисповедание:</span><span class="info-value">Ислам</span></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-language"></i> Языки
+                </div>
+                <div class="lang-item">
+                    <div class="lang-name"><span>Русский (C2)</span><span>100%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+                </div>
+                <div class="lang-item">
+                    <div class="lang-name"><span>Таджикский (C2)</span><span>100%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+                </div>
+                <div class="lang-item">
+                    <div class="lang-name"><span>Английский (C1)</span><span>80%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div>
+                </div>
+                <div class="lang-item">
+                    <div class="lang-name"><span>Немецкий (B1)</span><span>40%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-code"></i> Навыки
+                </div>
+                <div>
+                    <span class="skill-chip"><i class="fab fa-microsoft"></i> MS Office</span>
+                    <span class="skill-chip"><i class="fas fa-paintbrush"></i> Adobe Photoshop</span>
+                    <span class="skill-chip"><i class="fas fa-keyboard"></i> Слепой набор текста</span>
+                    <span class="skill-chip"><i class="fas fa-chalkboard"></i> Miro Board</span>
+                    <div style="font-size: 0.8rem; margin-top: 8px; color:#266d89;">&#9899; Кириллица / латиница — более 300 символов/мин</div>
+                    <div style="margin-top: 12px;">
+                        <span class="skill-chip"><i class="fas fa-chart-line"></i> Финансовый учёт</span>
+                        <span class="skill-chip"><i class="fas fa-gavel"></i> Налоговое право (базовые знания)</span>
+                        <span class="skill-chip"><i class="fas fa-handshake"></i> Межбанковские диспуты</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-certificate"></i> Дополнительно
+                </div>
+                <div class="info-badge" style="background:#eaf3f9;">
+                    <i class="fas fa-university"></i> Неполное техническое образование <br> (3 года, ТТУ им. М.С. Осими)
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right-panel">
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-briefcase"></i> Опыт работы
+                </div>
+
+                <!-- ООО Новосибхолод -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Подсобный рабочий</span> · <span class="job-company">ООО Новосибхолод</span></div>
+                        <div class="job-date">08.2011 — 03.2013</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Работа в складских помещениях</li>
+                        <li><i class="fas fa-chevron-right"></i> Учёт поступаемой бракованной продукции</li>
+                    </ul>
+                </div>
+
+                <!-- Банк Эсхата: Кредитный эксперт -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Кредитный эксперт</span> · <span class="job-company">ОАО Банк Эсхата</span></div>
+                        <div class="job-date">03.2018 — 11.2021</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Выдача бизнес и потребительских кредитов</li>
+                        <li><i class="fas fa-chevron-right"></i> Анализ кредитных заявок, оценка платёжеспособности</li>
+                    </ul>
+                </div>
+
+                <!-- Ведущий специалист (обновлённые даты 11.2021 - 06.2023) -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Ведущий специалист отдела розничных услуг</span> · <span class="job-company">ОАО Банк Эсхата</span></div>
+                        <div class="job-date">11.2021 — 06.2023</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Выдача бизнес и потребительских кредитов</li>
+                        <li><i class="fas fa-chevron-right"></i> Заключение депозитных договоров</li>
+                        <li><i class="fas fa-chevron-right"></i> Заключение договоров по пластиковым картам банка</li>
+                        <li><i class="fas fa-chevron-right"></i> Работа с межбанковскими диспутами клиентов</li>
+                        <li><i class="fas fa-chevron-right"></i> Мониторинг денежных переводов, поступающих на счета клиентов</li>
+                    </ul>
+                </div>
+
+                <!-- Помощник бухгалтера United Cargo -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Помощник бухгалтера</span> · <span class="job-company">United Cargo</span></div>
+                        <div class="job-date">06.2023 — 09.2025</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Участие в подготовке первичной документации</li>
+                        <li><i class="fas fa-chevron-right"></i> Сверка счетов, работа с накладными</li>
+                        <li><i class="fas fa-chevron-right"></i> Помощь в ведении бухгалтерского учёта (доходы/расходы)</li>
+                    </ul>
+                </div>
+
+                <!-- Преподаватель робототехники в школе Навовар -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Преподаватель робототехники</span> · <span class="job-company">Школа Навовар</span></div>
+                        <div class="job-date">01.2024 — 05.2024</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Обучение основам робототехники и алгоритмики</li>
+                        <li><i class="fas fa-chevron-right"></i> Подготовка учеников к соревнованиям по LEGO-конструированию</li>
+                    </ul>
+                </div>
+
+                <!-- Преподаватель начальных классов онлайн гимназии "Адель" -->
+                <div class="job">
+                    <div class="job-header">
+                        <div><span class="job-title">Преподаватель начальных классов (3-4 классы)</span> · <span class="job-company">Онлайн гимназия "Адель"</span></div>
+                        <div class="job-date">07.2024 — 27.05.2026</div>
+                    </div>
+                    <ul class="job-duties">
+                        <li><i class="fas fa-chevron-right"></i> Русский язык и литература</li>
+                        <li><i class="fas fa-chevron-right"></i> Математика</li>
+                        <li><i class="fas fa-chevron-right"></i> Окружающий мир</li>
+                        <li><i class="fas fa-chevron-right"></i> Английский язык</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-graduation-cap"></i> Образование
+                </div>
+                <div class="edu-item">
+                    <div class="edu-title">Средняя общеобразовательная школа №28</div>
+                    <div class="edu-meta">Среднее общее образование</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-title">Российско-таджикский славянский университет</div>
+                    <div class="edu-meta">Бакалавр филологии, лингвист (специалист по языкам)</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-title">Технический университет им. М. С. Осими</div>
+                    <div class="edu-meta">Неполное техническое образование (3 года обучения)</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-award"></i> Курсы & сертификаты
+                </div>
+                <div class="course-grid">
+                    <span class="course-badge">ОАО Банк Эсхата · М-1 (Степень С) 2018</span>
+                    <span class="course-badge">ОАО Банк Эсхата · М-2 (Степень А) 2019</span>
+                    <span class="course-badge">UCA · Основы бухгалтерского учёта</span>
+                    <span class="course-badge">UCA · Финансовый учёт 1</span>
+                    <span class="course-badge">Financial IQ · Финансовый учёт 1 (2021)</span>
+                    <span class="course-badge">Financial IQ · Управленческий учёт 1 (2022)</span>
+                    <span class="course-badge">Financial IQ · Налоги (2022)</span>
+                    <span class="course-badge">Financial IQ · Право (2022)</span>
+                </div>
+                <hr>
+                <!-- Хадис без номера, с символами ﷺ и رضي الله عنه -->
+                <div class="hadith-box">
+                    <div class="hadith-text">
+                        <i class="fas fa-quote-right" style="color:#b98f2b; margin-right: 6px;"></i> 
+                        Сообщается от Абу Хурайры <span class="arabic-respect">رَضِيَ اللَّهُ عَنْهُ</span>, что Посланник Аллаха ﷺ сказал:
+                    </div>
+                    <div style="margin-top: 8px; font-weight: 500;">
+                        «Когда человек умирает, его деяния прекращаются, кроме трёх: непрерывной милостыни (<strong>садака джария</strong>), знания, которым пользуются, и праведного ребёнка, который молится за него».
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer с новой датой -->
+    <div style="background: #F3F8FC; text-align: center; padding: 0.8rem; font-size: 0.7rem; color:#6c8d9e; border-top: 1px solid #e2edf2;">
+        <i class="far fa-calendar-check"></i> Актуальное резюме - 03.06.2026
+    </div>
+</div>
+
+<div id="toastMsg" class="toast-msg">Скопировано</div>
+
+<script>
+    function copyToClipboard(text, successMsg) {
+        if (!navigator.clipboard) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            showToast(successMsg || 'Скопировано');
+            return;
+        }
+        navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg || 'Скопировано');
+        }).catch(() => {
+            showToast('Не удалось скопировать');
+        });
+    }
+
+    function showToast(msg) {
+        const toast = document.getElementById('toastMsg');
+        toast.textContent = msg;
+        toast.style.opacity = '1';
+        setTimeout(() => {
+            toast.style.opacity = '0';
+        }, 1800);
+    }
+
+    const printBtn = document.getElementById('printResumeBtn');
+    if(printBtn) {
+        printBtn.addEventListener('click', () => {
+            window.print();
+        });
+    }
+
+    const phoneSpan = document.getElementById('phoneValue');
+    const emailSpan = document.getElementById('emailValue');
+    const tgSpan = document.getElementById('telegramValue');
+    if(phoneSpan) {
+        phoneSpan.style.cursor = 'pointer';
+        phoneSpan.addEventListener('click', () => copyToClipboard('+992 777 111 640', 'Телефон скопирован'));
+    }
+    if(emailSpan) {
+        emailSpan.style.cursor = 'pointer';
+        emailSpan.addEventListener('click', () => copyToClipboard('rasin.rajaby27@gmail.com', 'Email скопирован'));
+    }
+    if(tgSpan) {
+        tgSpan.style.cursor = 'pointer';
+        tgSpan.addEventListener('click', () => copyToClipboard('@rrp1990', 'Telegram скопирован'));
+    }
+</script>
+</body>
+</html>
